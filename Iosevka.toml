@@ -20,7 +20,7 @@ noLigation = true
     number-sign = "slanted"
 
 [buildPlans.Iosevka.weights.Regular]
-shape = 400
+shape = 380
 menu = 400
 css = 400
 
