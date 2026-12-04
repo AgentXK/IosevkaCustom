@@ -202,7 +202,7 @@ css = "italic"
 # ============================================================
 
 [buildPlans.IoskeleyMono.metricOverride]
-xHeight = 535
+xHeight = 530
 cap = 700
 ascender = 740
 sb = 90
@@ -212,7 +212,7 @@ accentClearance = 76
 accentHeight = 162
 accentStackOffset = 208
 
-leading = 1250
+leading = 1200
 parenSize = 860
 dotSize = 'blend(weight, [100, 110], [400, 125], [900, 150])'
 periodSize = 140
