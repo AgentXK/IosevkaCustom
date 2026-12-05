@@ -7,17 +7,27 @@ exportGlyphNames = false
 noLigation = true
 
   [buildPlans.Iosevka.variants]
-  inherits = "ss15"
+  inherits = "ss08"
 
     [buildPlans.Iosevka.variants.design]
-    g = "double-storey"
-    r = "serifed"
-    number-sign = "slanted"
+    six = "straight-bar"
+    nine = "straight-bar"
+    zero = "oval-reverse-slashed-split"
+    l = "serifed"
+    lower-theta = "oval"
+    asterisk = "penta-high"
+    paren = "normal"
+    brace = "curly"
 
     [buildPlans.Iosevka.variants.italic]
-    g = "single-storey-serifless"
-    r = "top-serifed"
-    number-sign = "slanted"
+    six = "straight-bar"
+    nine = "straight-bar"
+    zero = "oval-reverse-slashed-split"
+    l = "serifed"
+    lower-theta = "oval"
+    asterisk = "penta-high"
+    paren = "normal"
+    brace = "curly"
 
 [buildPlans.Iosevka.weights.Regular]
 shape = 380
@@ -30,7 +40,7 @@ menu = 700
 css = 700
 
 [buildPlans.Iosevka.widths.Normal]
-shape = 600
+shape = 560
 menu = 5
 css = "normal"
 
@@ -41,7 +51,7 @@ menu = "upright"
 css = "normal"
 
 [buildPlans.Iosevka.slopes.Italic]
-angle = 10
+angle = 11
 shape = "italic"
 menu = "italic"
 css = "italic"
@@ -52,7 +62,7 @@ cap = 750
 ascender = 750
 # xHeight: 525 * 1.02
 xHeight = 535
-leading = 1300
+leading = 1250
 winMetricAscenderPad = 0
 winMetricDescenderPad = 0
 powerlineScaleY = 1
@@ -167,7 +177,7 @@ lig-double-arrow-bar = "without-notch"
 lig-single-arrow-bar = "without-notch"
 
 [buildPlans.IoskeleyMono.weights.Regular]
-shape = 400
+shape = 380
 menu = 400
 css = 400
 
@@ -213,7 +223,7 @@ accentHeight = 162
 accentStackOffset = 208
 
 leading = 1200
-parenSize = 860
+parenSize = 900
 dotSize = 'blend(weight, [100, 110], [400, 125], [900, 150])'
 periodSize = 140
 
